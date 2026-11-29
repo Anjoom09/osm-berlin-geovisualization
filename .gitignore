@@ -1,0 +1,19 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Private API keys
+.streamlit/secrets.toml
+.env
+.env.*
+
+# macOS files
+.DS_Store
+
+# Temporary map files
+test_*.html
