@@ -1,4 +1,11 @@
 # Berlin OpenStreetMap Geovisualization Dashboard
+## Live Demo
+
+**[Launch the OSM Berlin Interactive Dashboard](https://osm-berlin-geovisualization-qghrtopyhqjbzomyyam9uo.streamlit.app/)**
+
+Explore Berlin's OpenStreetMap data through interactive choropleth maps, heatmaps, and point clusters. Compare geographic areas, examine data quality, and ask questions using the AI-powered chatbot.
+
+**Technologies:** Python · Streamlit · GeoPandas · Folium · Groq API
 
 An interactive geospatial data analysis and visualization application built with **Python, GeoPandas, Folium, and Streamlit**.
 
